@@ -1,3 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Channel Pilot</title>
+    <meta name="description" content="Learn how Channel Pilot handles account information, authentication, licenses, Cloudflare connections and generated videos.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Inter', sans-serif; }</style>
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+</head>
+<body class="bg-white text-slate-900">
+    <nav class="border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="/" class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold">C</div>
+                <span class="text-xl font-extrabold">ChannelPilot</span>
+            </a>
+            <a href="/" class="text-sm font-medium text-slate-600 hover:text-slate-900">← Back to Home</a>
+        </div>
+    </nav>
+
+    <main class="max-w-3xl mx-auto px-6 py-20">
+        <h1 class="text-4xl font-bold mb-2">Privacy Policy</h1>
+        <p class="text-slate-400 text-sm mb-10">Last updated: December 2026</p>
+
+        <div class="space-y-8 text-slate-600 leading-relaxed">
+
+            <section>
+                <h2 class="text-xl font-semibold text-slate-900 mb-3">1. Introduction</h2>
+                <p>This Privacy Policy explains how Channel Pilot handles information when you visit our website or use our self-service AI video generation application.</p>
+                <p class="mt-3">Channel Pilot uses third-party infrastructure to provide authentication, account and license management, video generation and file storage.</p>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-semibold text-slate-900 mb-3">2. Information We Process</h2>
+                <p>Depending on how you use the application, the information processed may include:</p>
+                <ul class="list-disc pl-6 mt-3 space-y-2">
+                    <li><strong>Account information:</strong> Information associated with your Google sign-in, such as your account identifier and the profile information made available through authentication.</li>
+                    <li><strong>License information:</strong> License redemption and activation information used to determine whether your account has access to video generation.</li>
+                    <li><strong>Generation information:</strong> Selected video categories, job identifiers, job status, timestamps and information required to display your generation history.</li>
+                    <li><strong>Generated files:</strong> Video files and associated storage references required to make completed videos available for download.</li>
+                    <li><strong>Cloudflare connection information:</strong> Information required to authorize and maintain the Cloudflare connection you initiate through the application.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-semibold text-slate-900 mb-3">3. Google Authentication</h2>
+                <p>Channel Pilot uses Google authentication through Supabase Auth. When you choose to sign in with Google, the authentication process involves Google and Supabase.</p>
+                <p class="mt-3">We use the resulting authenticated account to identify your Channel Pilot account, associate your license and manage your access to application features.</p>
+                <p class="mt-3">Google's handling of information is also subject to Google's own privacy policy.</p>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-semibold text-slate-900 mb-3">4. Supabase: Authentication, Database and Storage</h2>
+                <p>Channel Pilot uses Supabase for application authentication, database operations and video file storage.</p>
+                <p class="mt-3">This includes account-related information, license status, available video categories, generation-job records and the storage references needed to retrieve completed videos.</p>
+                <p class="mt-3">Generated video files are stored using Supabase Storage. The application makes completed videos available for download through temporary signed download links.</p>
+                <p class="mt-3">Supabase processes information according to its own service and privacy terms.</p>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-semibold text-slate-900 mb-3">5. Cloudflare Connection</h2>
+                <p>Channel Pilot allows users to connect their own Cloudflare account through Cloudflare's authorization process.</p>
+                <p class="mt-3">This connection is used to support AI image generation for videos. The authorization process requests the Cloudflare permissions displayed during connection, including the permissions needed for AI operations and account access.</p>
+                <p class="mt-3">Connection status and authorization-related information are processed through the application's Supabase-backed connection workflow.</p>
+                <p class="mt-3">Your use of Cloudflare is also subject to Cloudflare's privacy policy and terms.</p>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-semibold text-slate-900 mb-3">6. Payments and Licenses</h2>
+                <p>Channel Pilot uses license keys to control access to video generation. When you redeem a license, the application checks the key and associates the resulting license status with your authenticated account.</p>
+                <p class="mt-3">The video generator interface does not collect payment card details or provide an integrated card-payment checkout.</p>
+                <p class="mt-3">If you purchase access through a separate payment arrangement, the payment information you provide is handled through the relevant payment channel or provider. That provider's privacy policy applies to its processing of your payment information.</p>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-semibold text-slate-900 mb-3">7. Generated Videos and Retention</h2>
+                <p>Completed videos are retained for 24 hours after creation and are then automatically removed from the application's video storage workflow.</p>
+                <p class="mt-3">Users should download completed videos within this period if they wish to keep a copy.</p>
+                <p class="mt-3">Generation-job and account records may remain available separately from the video files so that the application can manage licenses, display generation history and operate its services. The exact retention period for these records depends on the application's database and operational configuration.</p>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-semibold text-slate-900 mb-3">8. Why We Use Information</h2>
+                <p>Information is processed as necessary to:</p>
+                <ul class="list-disc pl-6 mt-3 space-y-2">
+                    <li>Authenticate users and maintain their accounts.</li>
+                    <li>Verify and manage Channel Pilot licenses.</li>
+                    <li>Connect authorized Cloudflare accounts.</li>
+                    <li>Submit, process and monitor video-generation requests.</li>
+                    <li>Store completed videos and provide download access.</li>
+                    <li>Maintain, troubleshoot and protect the application.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-semibold text-slate-900 mb-3">9. Third-Party Services</h2>
+                <p>Channel Pilot relies on third-party services to operate. These include:</p>
+                <ul class="list-disc pl-6 mt-3 space-y-2">
+                    <li><strong>Google:</strong> Account authentication.</li>
+                    <li><strong>Supabase:</strong> Authentication, database operations and video storage.</li>
+                    <li><strong>Cloudflare:</strong> Authorized account connection and AI image generation.</li>
+                    <li><strong>Website delivery and content services:</strong> Services used to host or deliver website resources, fonts and application libraries.</li>
+                </ul>
+                <p class="mt-3">These providers process information under their own terms and privacy policies. Their availability and data-handling practices are not controlled entirely by Channel Pilot.</p>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-semibold text-slate-900 mb-3">10. Data Security</h2>
+                <p>Channel Pilot relies on its application infrastructure and service providers to process and protect account, license and generation information. No online service can guarantee absolute security.</p>
+                <p class="mt-3">Users should protect their Google accounts and avoid sharing their login credentials or license keys with others.</p>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-semibold text-slate-900 mb-3">11. Your Choices and Requests</h2>
+                <p>You can sign out of Channel Pilot through the application. You can also revoke the Cloudflare authorization you granted through the relevant Cloudflare account settings.</p>
+                <p class="mt-3">For questions or requests concerning account information or privacy, contact Channel Pilot through the support contact provided on the official website. Requests may need to be verified before action can be taken.</p>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-semibold text-slate-900 mb-3">12. Changes to This Policy</h2>
+                <p>This policy may be updated when Channel Pilot's features, integrations or data practices change. The latest version will be published on this page with its updated date.</p>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-semibold text-slate-900 mb-3">13. Contact</h2>
+                <p>For privacy-related questions, use the support contact provided on the official Channel Pilot website.</p>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="border-t border-slate-100 py-10 text-center text-sm text-slate-400">
+        <p>© 2026 Channel Pilot. All rights reserved.</p>
+    </footer>
+</body>
+</html>
 <!DOCTYPE html>
 <html lang="en">
 <head>
